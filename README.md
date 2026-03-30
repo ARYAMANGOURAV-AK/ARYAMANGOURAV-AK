@@ -11,7 +11,7 @@
 <!-- PROFILE BADGES -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aryaman_Gourav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryaman-gourav-402066367/)
 [![YouTube](https://img.shields.io/badge/YouTube-JD_Dragon_Gaming-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Jd_dragongaming)
-[![GitHub](https://img.shields.io/badge/GitHub-ARYAMAN--GOURAV-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ARYAMAN-GOURAV)
+[![GitHub](https://img.shields.io/badge/GitHub-ARYAMAN--GOURAV-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ARYAMANGOURAV-AK)
 [![Profile Views](https://komarev.com/ghpvc/?username=ARYAMAN-GOURAV&label=Profile+Views&color=00B4D8&style=for-the-badge)](https://github.com/ARYAMAN-GOURAV)
 
 <br/>
