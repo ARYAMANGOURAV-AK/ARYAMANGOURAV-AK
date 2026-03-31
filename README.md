@@ -43,7 +43,7 @@ What sets me apart is not just technical knowledge — it's **how I think about 
 | Degree | Institution | Location |
 |--------|-------------|----------|
 | 🎓 **PGDM** | EMPI Business School | New Delhi |
-| 🏛️ **B.Com** | MCNL | Bhubaneswar, Odisha |
+| 🏛️ **B.Com** | Maharishi College of Natural Law | Bhubaneswar, Odisha |
 | 📘 **XII (Science/Commerce)** | BJB Higher Secondary School | Bhubaneswar, Odisha |
 | 📗 **X** | BJEM School-II | Bhubaneswar, Odisha |
 
