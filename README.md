@@ -184,7 +184,7 @@ What sets me apart is not just technical knowledge — it's **how I think about 
 | 03 | *(IBM Data Analyst Professional)* | Coursera / IBM | 2026 |
 | 04 | *(Meta Data Analyst)* | Coursera / Meta| 2026 |
 | 05 | *(AWS Cloud Technical Essentials)* | Coursera / Amazon Web Service | 2026 |
-| 06 | *(Data-Driven Marketing Decision Making)* | IIMB | SWAYAM | 2026 |
+| 06 | *(Data-Driven Marketing Decision Making)* | SWAYAM / IIMB | 2026 |
 | 07 | *(Microsoft Power BI Data Analyst Associate)* | United Latino Students Association | 2025 |
 
 ---
