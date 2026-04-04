@@ -173,7 +173,7 @@ What sets me apart is not just technical knowledge — it's **how I think about 
 
 ---
 
-## 🏅 CERTIFICATIONS *(Add Yours Here)*
+## 🏅 CERTIFICATIONS *(https://drive.google.com/drive/folders/1i6AauqFYgNWIIA81RAJz7ULtT25oEuJq?usp=drive_link)*
  
 > 📌 Recruiters look for certifications from credible platforms. Add the ones you have or are working toward.
  
